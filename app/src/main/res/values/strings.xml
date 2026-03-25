@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Calculations</string>
+    <string name="plus">plus</string>
+    <string name="mult">mult</string>
+    <string name="equals">EQUALS</string>
+    <string name="hint_number">Enter number</string>
+</resources>
